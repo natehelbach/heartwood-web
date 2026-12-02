@@ -9,6 +9,11 @@
       "has": [{ "type": "host", "value": "www.heartwoodinvestments.ca" }],
       "destination": "https://heartwoodinvestments.ca/:path",
       "permanent": true
+    },
+    {
+      "source": "/management/properties/3385-lawrence",
+      "destination": "/management/properties/7-greencedar",
+      "permanent": true
     }
   ],
   "headers": [

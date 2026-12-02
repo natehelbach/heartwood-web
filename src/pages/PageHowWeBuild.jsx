@@ -73,7 +73,7 @@ function FoundationBand({ variant }) {
 }
 
 const PROJECTS = [
-  ['3385-lawrence', '3385 Lawrence Avenue East', 'HW_Render_3385-Lawrence.jpg'],
+  ['7-greencedar', '7 Greencedar Circuit', 'HW_Render_3385-Lawrence.jpg'],
   ['308-parkside', '308 Parkside Drive', '../photography/HW_Photo_308-Parkside_Townhomes-Day.jpg'],
   ['353-sherbourne', '353 Sherbourne Street', 'HW_Render_353-Sherbourne.jpg'],
 ]

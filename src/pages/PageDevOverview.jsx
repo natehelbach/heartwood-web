@@ -16,7 +16,7 @@ const R = '/assets/project-renders/'
 const P = '/assets/photography/'
 
 const PROJECTS = [
-  { name: '3385 Lawrence Avenue East', loc: 'Toronto, Ontario · 155 homes', img: R + 'HW_Render_3385-Lawrence.jpg', pos: 'center', r: 'properties/3385-lawrence' },
+  { name: '7 Greencedar Circuit', loc: 'Toronto, Ontario · 155 homes', img: R + 'HW_Render_3385-Lawrence.jpg', pos: 'center', r: 'properties/7-greencedar' },
   { name: '1570 Main Street West', loc: 'Hamilton, Ontario · 176 homes', img: R + 'HW_Render_1570-Main-Street_web.jpg', pos: 'center', r: 'properties/1570-main' },
   { name: '4094 Tomken Road', loc: 'Mississauga, Ontario · 250 homes', img: R + 'HW_Render_4094-Tomken-Road.jpg', pos: 'center', r: 'properties/4094-tomken' },
 ]

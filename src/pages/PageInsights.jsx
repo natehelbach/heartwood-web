@@ -341,8 +341,8 @@ function Issue({ go }) {
         </div>
       </header>
       <figure style={sx('margin:0 0 clamp(40px,5vw,72px)')}>
-        <img loading="lazy" decoding="async" src="/assets/website/HW_3385-Lawrence-Av-E_1.jpg" alt="Rendering of 3385 Lawrence Avenue East" style={sx('width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--hw-cool-grey)')} />
-        <figcaption style={sx('margin-top:12px;font-family:var(--font-subhead);font-size:12px;text-transform:uppercase')}>3385 Lawrence Avenue East, Toronto — rendering</figcaption>
+        <img loading="lazy" decoding="async" src="/assets/website/HW_3385-Lawrence-Av-E_1.jpg" alt="Rendering of 7 Greencedar Circuit" style={sx('width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--hw-cool-grey)')} />
+        <figcaption style={sx('margin-top:12px;font-family:var(--font-subhead);font-size:12px;text-transform:uppercase')}>7 Greencedar Circuit, Toronto — rendering</figcaption>
       </figure>
 
       <section style={sx(ISSUE_SECTION)}>
@@ -391,8 +391,8 @@ function Issue({ go }) {
       <section style={sx(ISSUE_SECTION)}>
         <IssueLabel n="03" label="Featured project" />
         <div style={sx('grid-column:span 2;min-width:0')}>
-          <img loading="lazy" decoding="async" src="/assets/website/HW_Render_3385-Lawrence-Courtyard.jpg" alt="Courtyard at 3385 Lawrence Avenue East" style={sx('width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin-bottom:28px')} />
-          <h2 style={sx(`margin:0 0 20px;${ISSUE_H2}`)}>3385 Lawrence Avenue East</h2>
+          <img loading="lazy" decoding="async" src="/assets/website/HW_Render_3385-Lawrence-Courtyard.jpg" alt="Courtyard at 7 Greencedar Circuit" style={sx('width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin-bottom:28px')} />
+          <h2 style={sx(`margin:0 0 20px;${ISSUE_H2}`)}>7 Greencedar Circuit</h2>
           <p style={sx(`margin:0 0 1.1em;max-width:680px;${BODY20}`)}>
             A purpose-built rental community in Scarborough, organised around a shared landscaped courtyard. The project reflects how we approach resilience: building systems chosen for long-term operating cost, generous amenity space residents actually use, and a design intended to age well rather than simply lease up quickly.
           </p>
@@ -405,7 +405,7 @@ function Issue({ go }) {
               </div>
             ))}
           </div>
-          <Hv as="button" onClick={() => go('properties/3385-lawrence')} s={`margin-top:24px;padding:0 0 4px;background:none;border:0;border-bottom:1.5px solid currentColor;cursor:pointer;color:var(--hw-black);${MONO};font-size:13px`} h="color:var(--hw-teal)">
+          <Hv as="button" onClick={() => go('properties/7-greencedar')} s={`margin-top:24px;padding:0 0 4px;background:none;border:0;border-bottom:1.5px solid currentColor;cursor:pointer;color:var(--hw-black);${MONO};font-size:13px`} h="color:var(--hw-teal)">
             View the project →
           </Hv>
         </div>

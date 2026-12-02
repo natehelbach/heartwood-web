@@ -98,7 +98,7 @@ const AUD = {
     stepsHeading: 'How it works',
     steps: [{ no: '01', title: 'Request access', body: 'Tell us about your firm. We confirm your registration within one business day.' }, { no: '02', title: 'Review the materials', body: 'Offering Memorandum, due diligence pack and client-ready summaries.' }, { no: '03', title: 'Allocate for clients', body: 'Start a subscription from the advisor portal. Your client signs electronically.' }, { no: '04', title: 'Stay informed', body: 'Statements, distributions and project updates for every client, in one place.' }],
     docs: [{ t: 'Advisor due diligence pack', m: 'Fund structure, track record, fees and risk factors.', cta: 'Request' }, { t: 'Offering Memoranda', m: 'Growth Trust and Income Trust.', cta: 'Request' }, { t: 'Client fact sheets', m: 'One page per trust, ready to share.', cta: 'Request' }, { t: 'Lunch & Learn for your office', m: 'We come to you, monthly in Toronto.', cta: 'Book' }],
-    contact: { n: 'Dustin Buenaventura', t: 'Capital Markets', img: '/assets/team/HW_Team_Dustin-Buenaventura.png', body: 'Your contact for advisor access, materials, subscriptions and client questions.' },
+    contact: { n: 'Dylan Kent', t: 'Capital Markets', img: '/assets/team/HW_Team_Dylan-Kent_HR.jpg', body: 'Your contact for advisor access, materials, subscriptions and client questions.' },
   },
   hnw: {
     lead: 'Homes built to last. Investments designed to endure.',
@@ -158,13 +158,13 @@ const AUD = {
 
 const EVENTS = [
   { id: 'e1', type: 'Investor Evening', date: 'Quarterly · Date TBA', format: 'In person · Toronto', title: 'An evening of wine and conversation', dek: 'Our quarterly gathering for every investor: private wealth, high-net-worth, institutional and advisors. A relaxed wine tasting with the Heartwood team and an update on the portfolio.', speaker: 'The Heartwood team', img: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1600&q=80' },
-  { id: 'e2', type: 'Lunch & Learn', date: 'Monthly · Mid-month', format: 'In person · Toronto', title: 'Exempt Market Dealer lunch', dek: 'A small monthly lunch for EMDs and their dealing representatives. A fund update, project news and an open Q&A with our investment team.', speaker: 'Dustin Buenaventura', img: L + 'HW_Lifestyle_33.jpg' },
+  { id: 'e2', type: 'Lunch & Learn', date: 'Monthly · Mid-month', format: 'In person · Toronto', title: 'Exempt Market Dealer lunch', dek: 'A small monthly lunch for EMDs and their dealing representatives. A fund update, project news and an open Q&A with our investment team.', speaker: 'Dylan Kent', img: L + 'HW_Lifestyle_33.jpg' },
   { id: 'e3', type: 'Building Tour', date: 'As milestones happen', format: 'On site', title: 'Building tours and grand openings', dek: 'When there’s something worth seeing, we open the doors: construction milestones, topping out, and opening tours of finished buildings.', speaker: 'Nic Green', img: R + 'HW_Render_3385-Lawrence-Courtyard.jpg' },
 ]
 const RESOURCES = [
   { id: 'r1', type: 'Past Webinars', title: 'Why purpose-built rental, why now — replay', dek: 'Recorded session with Q&A.', img: L + 'HW_Lifestyle_22.jpg', gated: false },
   { id: 'r2', type: 'Market Outlooks', title: 'Canadian rental housing outlook', dek: 'Supply pipeline, vacancy and rent trends across our markets.', img: R + 'HW_Render_2102-Lawrence.jpg', gated: true },
-  { id: 'r3', type: 'Case Studies', title: '3385 Lawrence Avenue East', dek: 'From acquisition to pre-construction: thesis, design and delivery plan.', img: R + 'HW_Render_3385-Lawrence.jpg', gated: true },
+  { id: 'r3', type: 'Case Studies', title: '7 Greencedar Circuit', dek: 'From acquisition to pre-construction: thesis, design and delivery plan.', img: R + 'HW_Render_3385-Lawrence.jpg', gated: true },
   { id: 'r4', type: 'Whitepapers', title: 'Climate-resilient housing and long-term value', dek: 'How resilient design changes operating cost and asset life.', img: R + 'HW_Render_Innovation.jpg', gated: true },
   { id: 'r5', type: 'Research', title: 'Mass timber in mid-rise rental', dek: 'Cost, schedule and carbon findings from our design work.', img: R + 'HW_Render_353-Sherbourne.jpg', gated: true },
   { id: 'r6', type: 'Past Webinars', title: 'Inside the Growth and Income strategies — replay', dek: 'Structure, targets and risk, explained by the team.', img: L + 'HW_Lifestyle_33.jpg', gated: false },
@@ -190,6 +190,7 @@ const BENEFITS = [
 ]
 const MEETING_TEAM = [
   { name: 'Dylan Kent', title: 'Director, Capital Markets', img: '/assets/team/headshots/HW_Team_Dylan-Kent_2026_Toned.jpg' },
+  { name: 'Cole Cameron', title: 'Associate, Capital Markets', img: '/assets/team/headshots/HW_Team_Cole-Cameron_2026.jpg' },
 ]
 
 const chipStyle = (on) => `border:1.5px solid var(--hw-black);background:${on ? '#212121' : 'transparent'};color:${on ? '#F9F9F9' : '#212121'};cursor:pointer;${MONO};font-size:13px`

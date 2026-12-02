@@ -398,7 +398,6 @@ function KeyRows({ items, k = 'k', v = 'v', grid }) {
 // "Speak with our investment team" beside the strategy pages' form: [name, title, photo, keep name on one line].
 const INVEST_CONTACTS = [
   ['Dylan Kent', 'Director, Capital Markets', '/assets/team/headshots/HW_Team_Dylan-Kent_2026_Toned.jpg'],
-  ['Dustin Buenaventura', 'Director, Business Development', '/assets/team/headshots/HW_Team_Dustin-Buenaventura_2026_Toned.jpg', true],
 ]
 
 const REGION = { ON: 'Ontario', QC: 'Quebec', NS: 'Nova Scotia', BC: 'British Columbia', AB: 'Alberta', CA: 'California', WA: 'Washington' }
